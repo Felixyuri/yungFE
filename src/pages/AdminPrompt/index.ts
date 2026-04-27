@@ -1,0 +1,1 @@
+export { AdminPromptPage } from './AdminPromptPage'

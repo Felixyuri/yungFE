@@ -1,0 +1,19 @@
+@theme {
+  --font-sans: 'Manrope', sans-serif;
+  --font-display: 'Sora', sans-serif;
+
+  --color-night-950: #070b14;
+  --color-night-925: #0b1020;
+  --color-night-900: #101627;
+  --color-night-875: #141d31;
+  --color-night-850: #172137;
+  --color-night-800: #1d2942;
+  --color-slate-450: #93a0bf;
+  --color-slate-350: #b5c0dd;
+  --color-signal-violet: #8b7dff;
+  --color-signal-indigo: #6f8cff;
+  --color-signal-cyan: #53c2ff;
+  --color-signal-aqua: #79f0dd;
+
+  --shadow-panel: 0 28px 90px rgba(2, 6, 23, 0.45);
+}
